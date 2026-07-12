@@ -9,16 +9,6 @@ This repository contains performance testing scripts written with **k6** for two
 
 ---
 
-## Project Structure
-
-```text
-.
-├── question1.js
-├── question2.js
-└── README.md
-```
-
----
 ## Video Demonstration
 
 
