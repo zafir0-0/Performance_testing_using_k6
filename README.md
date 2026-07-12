@@ -19,6 +19,9 @@ https://github.com/user-attachments/assets/9d1f5b8c-c23d-4fa5-b473-905973ee6174
 
 # Scenario 1 – Daily Finance API Performance Test
 
+### Report
+<img width="1047" height="887" alt="image" src="https://github.com/user-attachments/assets/02f991f2-2b5b-4996-ad3f-1b3ed1f0296d" />
+
 ### APIs Tested
 
 | Method | Endpoint          |
@@ -66,6 +69,9 @@ https://github.com/user-attachments/assets/9d1f5b8c-c23d-4fa5-b473-905973ee6174
 ---
 
 # Scenario 2 – DemoQA BookStore Performance Test
+### Report
+<img width="1122" height="827" alt="image" src="https://github.com/user-attachments/assets/d274ecec-dc24-46a1-b18a-9484c322de42" />
+
 
 ### API Tested
 
